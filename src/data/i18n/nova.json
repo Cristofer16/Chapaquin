@@ -35,60 +35,66 @@
     },
     "sections": {
       "nova-hero-wireframe": {
-        "eyebrow": "STRATEGIA / DESIGN / TECHNOLOGIA",
+        "eyebrow": "ENTRETENIMIENTO / SHOW / INNOVACION",
         "heading": "Chapaquin",
         "headingAccent": "Eventos",
         "description": "Tu celebración completa en un solo lugar: decoración, shows y alegría en Potosí.",
         "primaryCTA": { "label": "Inicia tu pedido", "href": "#kontakt" },
         "secondaryCTA": { "label": "Sobre Nosotros", "href": "#zespol" },
-        "trustedBy": "Zaufali nam",
-        "trustItems": ["MODO", "LUMI", "KOVO", "NOMA", "ASPEKT"],
-        "image": "/assets/images/t001-nova/t001-nova-hero.webp",
-        "imageAlt": "Strateg pracujący przy laptopie",
+        "trustedBy": "Confia en nosotros",
+        "trustItems": ["LULU", "LUMI", "KOVO", "NOMA", "ASPEKT"],
+        "image": "/assets/images/t001-nova/banner.png",
+        "imageAlt": "Banner de Chapaquin Eventos",
         "stats": [
-          { "value": "2000+", "label": "Zrealizowanych projektów" },
-          { "value": "10+", "label": "Lat doświadczenia" },
-          { "value": "800+", "label": "Godzin pracy nad produktem" },
-          { "value": "150M+", "label": "Przychodu u naszych klientów" }
+          { "value": "500+", "label": "Eventos realizados" },
+          { "value": "5+", "label": "Añps de experiencia" },
+          { "value": "800+", "label": "Horas de trabajo en el producto" },
+          { "value": "1500+", "label": "Ingresos de nuestros clientes" }
         ]
       },
       "nova-projects": {
-        "title": "Pomysły zamieniamy w realne efekty",
-        "description": "Łączymy strategiczne myślenie, dopracowany design i nowoczesne technologie, aby tworzyć strony, które nie tylko wyglądają dobrze, ale przede wszystkim działają.",
-        "linkLabel": "Zobacz realizacje",
+        "title": "Catalogo de Productos a ofrecer",
+        "description": "¡Haz que tu celebración sea inolvidable! Ofrecemos artículos de primera calidad para eventos especiales, decoraciones de variados estilos, juguetes y accesorios para piñatas, además de distintos tipos de bolsas y envases para tu piñata. ¡Todo lo que necesitas para armar la fiesta perfecta en un solo lugar!",
+        "linkLabel": "Ver los productos",
         "linkHref": "#realizacje",
         "items": [
-          { "category": "Strony internetowe", "title": "Marka premium z nową stroną", "image": "/assets/images/t001-nova/t001-nova-project-laptop.webp", "alt": "Laptop z projektem strony internetowej" },
-          { "category": "Wizerunek marki", "title": "Nowy wizerunek dla ambitnej marki", "image": "/assets/images/t001-nova/t001-nova-project-building.webp", "alt": "Nowoczesny budynek jako przykład realizacji" }
+          { "category": "Velas", "title": "Velas de cumpleaños - 8 Bs. Unidad", "image": "/assets/images/t001-nova/Velas.jpeg", "alt": "Velas de cumpleaños" },
+          { "category": "Bolsas", "title": "Bolsas de cumpleaños - 180 Bs. Docena", "image": "/assets/images/t001-nova/Bolsas.jpeg", "alt": "Bolsas de cumpleaños" },
+          { "category": "Vengalas", "title": "Vengalas - 10 Bs. Unidad", "image": "/assets/images/t001-nova/Vengalas.jpeg", "alt": "Vengalas de cumpleaños" },
+          { "category": "Set_Cumpleaños", "title": "Set de cumpleaños - 50 Bs. Docena", "image": "/assets/images/t001-nova/Set_cumpleaños.jpeg", "alt": "Set de cumpleaños" },
+          { "category": "Globos", "title": "Globos - 25 Bs. Bolsa", "image": "/assets/images/t001-nova/Globos.jpeg", "alt": "Globos de cumpleaños" },
+          { "category": "Kit_Globos", "title": "Kit de globos - 60 Bs. Unidad", "image": "/assets/images/t001-nova/Kit_globos.jpeg", "alt": "Kit de globos" },
+          { "category": "Globos_decorativos", "title": "Golbos de feliz cumpleaños -  30 Bs. Unidad", "image": "/assets/images/t001-nova/Globos_decorativos.jpeg", "alt": "Decoraciones de cumpleaños" },
+          { "category": "Envases", "title": "Envases para té piñatas - 230 Bs. Docena", "image": "/assets/images/t001-nova/Envases_2.jpeg", "alt": "Envases para piñatas" }
         ]
       },
       "nova-services": {
-        "title": "Nasze usługi",
-        "description": "Kompleksowe wsparcie na każdym etapie, od koncepcji po wdrożenie i dalszy rozwój.",
-        "linkLabel": "Zobacz wszystkie",
+        "title": "Nuestros servicios",
+        "description": "Vive una experiencia con servicio de calidad y gran variedad en cada detalle de tu fiesta.",
+        "linkLabel": "Ver todos los servicios",
         "linkHref": "#uslugi",
         "items": [
-          { "number": "01.", "icon": "palette", "title": "UX/UI Design", "description": "Nowoczesny i funkcjonalny design dopasowany do Twojej marki. Projektujemy doświadczenia, które są intuicyjne i wspierają cele biznesowe." },
-          { "number": "02.", "icon": "browser", "title": "Strony internetowe", "description": "Szybkie, responsywne i zoptymalizowane rozwiązania dla biznesu. Tworzymy strony, które dobrze wyglądają i skutecznie prowadzą do kontaktu." },
-          { "number": "03.", "icon": "paint-brush", "title": "Identyfikacja wizualna", "description": "Spójny wizerunek, który wyróżnia markę i buduje zaufanie. Łączymy strategię, typografię i detale w jeden rozpoznawalny kierunek." },
-          { "number": "04.", "icon": "lifebuoy", "title": "Wsparcie i rozwój", "description": "Stała opieka i rozwój strony po uruchomieniu projektu. Pomagamy utrzymać stronę aktualną, sprawną i gotową na kolejne etapy." }
+          { "number": "01.", "icon": "mask-happy", "title": "Show de payasos", "description": "Ofrecemos diversos tipos de show de payasos: Show por hora en el cual solo es un payaso, su parlante y sus juegos. Mini show, son tres horas en las cuales se ofrecen dos payasos, una botarga, un inflable, dos parlantes, su escenario y sus juegos." },
+          { "number": "02.", "icon": "confetti", "title": "Hora loca", "description": "Un momento para liberate y pasarlo bien, el cual incluye: 10 personas, Zanqueros, Robot led, Arlequines, Bailarine, Payasos, Animadoras, 100 Globos pensil, Sombrero especial para la festejada, Tiburones inflables de hora loka y Dragón chino original" },
+          { "number": "03.", "icon": "baby", "title": "Baby shower", "description": "Son de dos hora y media a tres horas en la cual se ofrece dos payasos, su botarga de bebe, escenario y sus parlantes" },
+          { "number": "04.", "icon": "paint-brush", "title": "Pinta caritas", "description": "Es una hora o dos y incluye material ipoalirgenico, brillos cosméticos y diseños a eleccion. Esta incluido en el show completo" }
         ]
       },
       "nova-team": {
-        "title": "Ludzie, którzy tworzą wartość",
-        "description": "Jesteśmy zespołem specjalistów, którzy łączą pasję do technologii z wyczuciem dobrego designu. Każdy projekt dopasowujemy do marki, jej celów i odbiorców.",
-        "image": "/assets/images/t001-nova/t001-nova-about-team.webp",
-        "imageAlt": "Zespół Nova podczas pracy nad projektem",
-        "checks": ["Strategiczne podejście", "Indywidualne podejście", "Realne wsparcie"],
-        "teamCount": "10+",
-        "teamLabel": "specjalistów w zespole",
-        "teamAriaLabel": "Nasz zespół",
+        "title": "Personas que crean valor",
+        "description": "Somos un equipo de especialistas que combina la pasión por los niños, los juegos dinámicos, el canto y el baile, con un gran carisma para animar fiestas. Siempre damos lo mejor de nosotros para demostrar versatilidad y entusiasmo en cada evento que realizamos.",
+        "image": "/assets/images/t001-nova/logo.jpeg",
+        "imageAlt": "El equipo de Chapaquin Eventos trabajando en un proyecto",
+        "checks": ["Creatividad grupal", "Carisma individual", "Diversión garantizada"],
+        "teamCount": "6+",
+        "teamLabel": "Especialistas del equipo",
+        "teamAriaLabel": "Nuestro equipo",
         "teamAvatars": [
           { "src": "/assets/images/t001-nova/t001-nova-avatar-01@220.webp", "alt": "Członkini zespołu Nova" },
           { "src": "/assets/images/t001-nova/t001-nova-avatar-02@220.webp", "alt": "Członek zespołu Nova" },
           { "src": "/assets/images/t001-nova/t001-nova-avatar-03@220.webp", "alt": "Członkini zespołu Nova" }
         ],
-        "buttonLabel": "Poznaj zespół",
+        "buttonLabel": "Conozca al equipo",
         "buttonHref": "#zespol"
       },
       "faq3": {
